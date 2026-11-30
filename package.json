@@ -34,10 +34,10 @@
     "ur"
   ],
   "homepage":
-    "https://gitlab.com/tallero/crash-js-webpack",
+    "https://github.com/themartiancompany/crash-js-webpack",
   "bugs": {
     "url":
-      "https://gitlab.com/tallero/crash-js-webpack/issues"
+      "https://github.com/themartiancompany/crash-js-webpack/issues"
   },
   "repository": {
     "type":
